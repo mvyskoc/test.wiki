@@ -1,0 +1,24 @@
+Media wiki
+== Level 2 ==
+obsah - level2
+;item 1
+: definition 1
+;item 2
+: definition 2-1
+: definition 2-2
+
+Text before
+----
+Text after
+
+=== Level 3 ===
+obsah - level3
+
+==== Level 4 ====
+obsah - level4
+
+===== Level 5 =====
+obsah - level5
+
+====== Level 6 ======
+obsah - level6
